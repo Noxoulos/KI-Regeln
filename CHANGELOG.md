@@ -6,6 +6,11 @@ Die Versionierung ist datumsbasiert. Eine Version beschreibt einen bewusst nutzb
 
 ## Unreleased
 
+### Prüfmethoden für KI-Anwendungen (01.01.2027)
+
+- [Browserablauf, Modellvergleich und Dateiannahme](Testing-und-QA/KI-Anwendungen-pruefen.md) im QA-Workflow verknüpft.
+- Drei ECC-Quellen mit Stand und Einordnung erfasst. Der Skill-Katalog bleibt unverändert.
+
 ### 35 weitere Skills archiviert (29.12.2026)
 
 - 35 Skills, die nur in einem der durchsuchten Projekte vorkommen, stehen im Katalog auf `retired`. Damit sind 82 Skills aktiv, 71 archiviert und 3 abgelöst. Es gilt dieselbe Regel wie am 28.12.2026: nichts gelöscht oder verschoben, alle Links bleiben gültig. Übersicht: [Skill-Streichliste](Dokumentation/Skill-Streichliste.md);

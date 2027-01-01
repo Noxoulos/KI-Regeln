@@ -46,6 +46,10 @@ lokales Projekt-/Human-Gate
 
 Nicht jeder Schritt ist für jede Änderung nötig.
 
+Bei KI-Anwendungen mit Dateiannahme, Browser oder Modellvergleich helfen die
+[Prüffälle für KI-Anwendungen](../Testing-und-QA/KI-Anwendungen-pruefen.md).
+Sie ergänzen die gewählten Testebenen und setzen keine externe Erweiterung voraus.
+
 ## Native Ausführung und Reportübergabe
 
 Vor der Testausführung die projektlokalen Vorgaben, Sprache/Framework, OS-/Runtime-Capabilities und Ausführungsrechte ermitteln. Die Regeln in `../Testing-und-QA/Umgebungsabhaengige-Verifikation-und-Reports.md` führen zur kleinsten geeigneten Prüfung. Fehlende Umgebungen und übersprungene Tests bleiben sichtbar, statt durch grüne Teilchecks kompensiert zu werden.

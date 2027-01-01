@@ -1,5 +1,5 @@
 schema_version: 2
-last_updated: '2026-10-29'
+last_updated: '2027-01-01'
 
 # Mutable external sources whose changes may affect local rules or skills.
 # A changed upstream is a review signal, never an automatic sync instruction.
@@ -2576,6 +2576,52 @@ sources:
       - Evals/Programmieren/refactoring/cases.yml
     notes:
       - Am 2026-12-26 war das TLS-Zertifikat der Seite abgelaufen. Gelesen wurden Archivfassungen vom Januar und März 2023 bei web.archive.org; die Live-Fassung ist ungeprüft.
+
+  - id: ecc-qa-e2e-testing
+    area: Testing-und-QA
+    kind: github-file
+    repository: affaan-m/ECC
+    path: skills/e2e-testing/SKILL.md
+    ref: main
+    monitor_mode: exact-sha
+    cadence: quarterly
+    observed_sha: 66e9370d8016974c35538c2caa3758dd3519172d
+    last_checked: '2027-01-01'
+    local_impact:
+      - Testing-und-QA/KI-Anwendungen-pruefen.md
+      - Testing-und-QA/Quellen-und-Inspirationen.md
+    notes:
+      - Browserzustand, Interaktion und Ergebnisdatei im Zusammenhang prüfen.
+  - id: ecc-qa-eval-harness
+    area: Testing-und-QA
+    kind: github-file
+    repository: affaan-m/ECC
+    path: skills/eval-harness/SKILL.md
+    ref: main
+    monitor_mode: exact-sha
+    cadence: quarterly
+    observed_sha: 133193446a3116e96648081aabcf4f2ea863b0e0
+    last_checked: '2027-01-01'
+    local_impact:
+      - Testing-und-QA/KI-Anwendungen-pruefen.md
+      - Testing-und-QA/Quellen-und-Inspirationen.md
+    notes:
+      - Modellverhalten getrennt von deterministischen Verträgen und mit vorab definierten Kriterien bewerten.
+  - id: ecc-qa-security-review
+    area: Testing-und-QA
+    kind: github-file
+    repository: affaan-m/ECC
+    path: skills/security-review/SKILL.md
+    ref: main
+    monitor_mode: exact-sha
+    cadence: quarterly
+    observed_sha: 0cae2f1e6163c32dc1b5e384b54eb6e007b8a9f8
+    last_checked: '2027-01-01'
+    local_impact:
+      - Testing-und-QA/KI-Anwendungen-pruefen.md
+      - Testing-und-QA/Quellen-und-Inspirationen.md
+    notes:
+      - Dateiannahme in Schichten prüfen und Fehlermeldungen auf vertrauliche Daten kontrollieren.
 
 policy:
   on_change: review-only

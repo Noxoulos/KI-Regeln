@@ -1,12 +1,25 @@
 # Quellen und Inspirationen – Testing und QA
 
-Stand: 2026-08-23
+Stand: 2027-01-01
 
 Dieser Bereich wurde aus mehreren unabhängigen Quellen synthetisiert. Externe Skills dienen als Radar und Praxismuster; fachliche Regeln werden soweit möglich gegen Primärdokumentation, etablierte Testing-Literatur oder Standards gegengeprüft.
 
 Es wurden keine fremden Skilltexte übernommen. Die lokalen Regeln sind eigenständig formuliert und bewusst frameworkneutral abstrahiert.
 
 ## Mutable Agent-Skill-Upstreams
+
+### ECC – Prüfmethoden für KI-Anwendungen
+
+Stand vom 01.01.2027. Die [lokale Anleitung](KI-Anwendungen-pruefen.md) verbindet drei methodische Anregungen.
+
+- [e2e-testing](https://github.com/affaan-m/ECC/blob/d2ea884e813acaef74362f09a53f4a5d6626ecdd/skills/e2e-testing/SKILL.md) – Browserzustand, Interaktion und Ergebnisdatei im Zusammenhang prüfen.
+- [eval-harness](https://github.com/affaan-m/ECC/blob/d2ea884e813acaef74362f09a53f4a5d6626ecdd/skills/eval-harness/SKILL.md) – Modellverhalten getrennt von deterministischen Verträgen und mit vorab definierten Kriterien bewerten.
+- [security-review](https://github.com/affaan-m/ECC/blob/d2ea884e813acaef74362f09a53f4a5d6626ecdd/skills/security-review/SKILL.md) – Dateiannahme in Schichten prüfen und Fehlermeldungen auf vertrauliche Daten kontrollieren.
+
+Die Texte und Beispiele wurden eigenständig erstellt. Die verlinkten Dateien dienen als Quellen.
+Es werden keine fremden Skills, Installationsskripte, Hooks, externen Prüfdienste oder automatischen
+Aktualisierungen aktiviert. Die [Lizenzdatei](https://github.com/affaan-m/ECC/blob/d2ea884e813acaef74362f09a53f4a5d6626ecdd/LICENSE)
+wurde am selben Stand gelesen. Änderungen am beobachteten Zweig sind nur ein Anlass zur erneuten Prüfung.
 
 ### Anthropic – `testing-strategy`
 
