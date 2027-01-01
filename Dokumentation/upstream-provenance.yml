@@ -1,6 +1,6 @@
 schema_version: 2
 source_registry: Dokumentation/upstream-sources.yml
-last_reviewed: '2026-10-29'
+last_reviewed: '2027-01-01'
 sources:
 - source_id: tobi-qmd-sdk-api
   reviewed_at: '2026-10-29'
@@ -2930,4 +2930,105 @@ sources:
     source_path: plugins/chart-honesty/skills/chart-honesty/SKILL.md
     observed_ref: main
     observed_blob_sha: 74edf3aeec4c5b6034abe86ec94a23d3cf03c255
-
+- source_id: ecc-qa-e2e-testing
+  reviewed_at: '2027-01-01'
+  repository_commit: d2ea884e813acaef74362f09a53f4a5d6626ecdd
+  use_class: reference/inspiration
+  review_status: assessed
+  material_scope: concepts/methods-only
+  classification_evidence:
+  - Browserzustand, Interaktion und Ergebnisdatei im Zusammenhang prüfen.
+  - Eigenständig formulierte Anleitung und Beispiele. Kein fremder Skilltext oder Programmcode übernommen.
+  similarity_audit: not-comparable
+  redistribution_reliance: not-relied-on
+  license_spdx: MIT
+  license_source: https://github.com/affaan-m/ECC/blob/d2ea884e813acaef74362f09a53f4a5d6626ecdd/LICENSE
+  license_source_commit_or_ref: d2ea884e813acaef74362f09a53f4a5d6626ecdd
+  license_path: LICENSE
+  license_blob_sha: b832b6f642312312367c07688dc7426db40a82ed
+  path_specific_license_notes:
+  - Die betrachtete Markdown-Datei enthält keine abweichende Lizenzangabe. Es werden nur Methoden beschrieben.
+  license_status_at_observation: verified-at-snapshot
+  notice_requirement: none-for-reference-only
+  redistribution_status: not-relied-on
+  license_evidence:
+    artifact_declarations: []
+    same_state_files:
+    - path: LICENSE
+      blob_sha: b832b6f642312312367c07688dc7426db40a82ed
+      spdx: MIT
+    notes:
+    - Die Lizenzdatei und die Methodenbeschreibung wurden am selben Commit gelesen.
+  source_snapshot:
+    repository: affaan-m/ECC
+    source_path: skills/e2e-testing/SKILL.md
+    observed_ref: main
+    observed_blob_sha: 66e9370d8016974c35538c2caa3758dd3519172d
+- source_id: ecc-qa-eval-harness
+  reviewed_at: '2027-01-01'
+  repository_commit: d2ea884e813acaef74362f09a53f4a5d6626ecdd
+  use_class: reference/inspiration
+  review_status: assessed
+  material_scope: concepts/methods-only
+  classification_evidence:
+  - Modellverhalten getrennt von deterministischen Verträgen und mit vorab definierten Kriterien bewerten.
+  - Eigenständig formulierte Anleitung und Beispiele. Kein fremder Skilltext oder Programmcode übernommen.
+  similarity_audit: not-comparable
+  redistribution_reliance: not-relied-on
+  license_spdx: MIT
+  license_source: https://github.com/affaan-m/ECC/blob/d2ea884e813acaef74362f09a53f4a5d6626ecdd/LICENSE
+  license_source_commit_or_ref: d2ea884e813acaef74362f09a53f4a5d6626ecdd
+  license_path: LICENSE
+  license_blob_sha: b832b6f642312312367c07688dc7426db40a82ed
+  path_specific_license_notes:
+  - Die betrachtete Markdown-Datei enthält keine abweichende Lizenzangabe. Es werden nur Methoden beschrieben.
+  license_status_at_observation: verified-at-snapshot
+  notice_requirement: none-for-reference-only
+  redistribution_status: not-relied-on
+  license_evidence:
+    artifact_declarations: []
+    same_state_files:
+    - path: LICENSE
+      blob_sha: b832b6f642312312367c07688dc7426db40a82ed
+      spdx: MIT
+    notes:
+    - Die Lizenzdatei und die Methodenbeschreibung wurden am selben Commit gelesen.
+  source_snapshot:
+    repository: affaan-m/ECC
+    source_path: skills/eval-harness/SKILL.md
+    observed_ref: main
+    observed_blob_sha: 133193446a3116e96648081aabcf4f2ea863b0e0
+- source_id: ecc-qa-security-review
+  reviewed_at: '2027-01-01'
+  repository_commit: d2ea884e813acaef74362f09a53f4a5d6626ecdd
+  use_class: reference/inspiration
+  review_status: assessed
+  material_scope: concepts/methods-only
+  classification_evidence:
+  - Dateiannahme in Schichten prüfen und Fehlermeldungen auf vertrauliche Daten kontrollieren.
+  - Eigenständig formulierte Anleitung und Beispiele. Kein fremder Skilltext oder Programmcode übernommen.
+  similarity_audit: not-comparable
+  redistribution_reliance: not-relied-on
+  license_spdx: MIT
+  license_source: https://github.com/affaan-m/ECC/blob/d2ea884e813acaef74362f09a53f4a5d6626ecdd/LICENSE
+  license_source_commit_or_ref: d2ea884e813acaef74362f09a53f4a5d6626ecdd
+  license_path: LICENSE
+  license_blob_sha: b832b6f642312312367c07688dc7426db40a82ed
+  path_specific_license_notes:
+  - Die betrachtete Markdown-Datei enthält keine abweichende Lizenzangabe. Es werden nur Methoden beschrieben.
+  license_status_at_observation: verified-at-snapshot
+  notice_requirement: none-for-reference-only
+  redistribution_status: not-relied-on
+  license_evidence:
+    artifact_declarations: []
+    same_state_files:
+    - path: LICENSE
+      blob_sha: b832b6f642312312367c07688dc7426db40a82ed
+      spdx: MIT
+    notes:
+    - Die Lizenzdatei und die Methodenbeschreibung wurden am selben Commit gelesen.
+  source_snapshot:
+    repository: affaan-m/ECC
+    source_path: skills/security-review/SKILL.md
+    observed_ref: main
+    observed_blob_sha: 0cae2f1e6163c32dc1b5e384b54eb6e007b8a9f8
